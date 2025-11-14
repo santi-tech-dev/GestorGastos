@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612719195980",
+    "project_id": "gestor-gastos-santiago",
+    "storage_bucket": "gestor-gastos-santiago.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612719195980:android:c02ddc96bf38837d5801e9",
+        "android_client_info": {
+          "package_name": "com.example.gestor_gastos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVaccP4q6Q6eSDaaGUjfaWYj7rs3SqSj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
